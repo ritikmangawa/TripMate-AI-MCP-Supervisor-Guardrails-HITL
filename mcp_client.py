@@ -84,7 +84,7 @@ client = MultiServerMCPClient(
             # Automatically use custom_weather_mcp_server.py
             # from the current project directory.
             "args": [
-                str(WEATHER_SERVER_PATH)
+                str("D:\AI\TripMate-AI-MCP-Supervisor-Guardrails-HITL\custom_weather_mcp_server.py")
             ],
 
             "env": WEATHER_ENV
