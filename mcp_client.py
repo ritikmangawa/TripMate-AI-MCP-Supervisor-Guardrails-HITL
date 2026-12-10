@@ -47,10 +47,9 @@ WEATHER_ENV["OPENWEATHER_API_KEY"] = (
 # ==========================================
 
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model="openai/gpt-oss-20b",
     api_key=GROQ_API_KEY
 )
-
 
 # ==========================================
 # MCP client configuration
@@ -84,7 +83,7 @@ client = MultiServerMCPClient(
             # Automatically use custom_weather_mcp_server.py
             # from the current project directory.
             "args": [
-                str("D:\AI\TripMate-AI-MCP-Supervisor-Guardrails-HITL\custom_weather_mcp_server.py")
+                str(WEATHER_SERVER_PATH)
             ],
 
             "env": WEATHER_ENV
