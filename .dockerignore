@@ -1,0 +1,21 @@
+# Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Secrets & local config
+.env
+.env.*
+
+# Git & editor/OS files
+.git/
+.gitignore
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
